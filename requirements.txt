@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+langchain
+langchain-openai
+langchain-community
+python-dotenv
+duckduckgo-search
+trafilatura
+httpx
+streamlit
+langchain-text-splitters
+langchain_google_genai
+pymupdf
+fitz
